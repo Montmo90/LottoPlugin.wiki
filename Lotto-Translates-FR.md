@@ -29,7 +29,7 @@ Ensuite vous pouvez utiliser le commande ``!lotto reload`` pour recharger les fi
     <TranslateStruct id="settings" value="Réglages:" />
     <TranslateStruct id="config" value="&gt; !lotto config - Affiche la configuration" />
     <TranslateStruct id="open" value="&gt; !lotto open &lt;bool&gt; - Ouvre ou ferme le lotto" />
-    <TranslateStruct id="number" value="&gt; !lotto number max &lt;number&gt; - Change le nombre maximum de l'intervale que le joueur peut jouer" />
+    <TranslateStruct id="number" value="&gt; !lotto number max &lt;number&gt; - Change le nombre maximum de l'intervalle pouvant être joué" />
     <TranslateStruct id="ticket" value="Ticket:" />
     <TranslateStruct id="prix" value="&gt; !lotto ticket prix &lt;number&gt; - Change le prix du ticket" />
     <TranslateStruct id="multiple" value="&gt; !lotto ticket multiple &lt;bool&gt; - Les joueurs peuvent participé au lotto plusieurs fois" />
