@@ -73,7 +73,7 @@ Ensuite vous pouvez utiliser le commande ``!lotto reload`` pour recharger les fi
     <TranslateStruct id="gainTotal" value="&gt; Le montant de la cagnotte : {0:N0} SC" />
     <TranslateStruct id="gain" value="&gt; Le gain ajouté après chaque tirage du lotto : {0:N0} SC" />
     <TranslateStruct id="maxi" value="&gt; Le montant maximum de la cagnotte du lotto : {0:N0} SC" />
-    <TranslateStruct id="cumulate" value="&gt; Les cagnottes sont cumulés tant qu'elles ne sont pas gagnés : {0}" />
+    <TranslateStruct id="cumulate" value="&gt; Le gain est ajouté à la cagnotte tant que le lotto n'est pas gagné : {0}" />
     <TranslateStruct id="partage" value="&gt; La cagnotte est partagée entre les gagnants : {0}" />
     <TranslateStruct id="auto" value="&gt; Le tirage est automatique : {0}" />
     <TranslateStruct id="days" value="&gt; Les jours du tirage au sort automatique {0}{1}{2}{3}{4}{5}{6}" />
