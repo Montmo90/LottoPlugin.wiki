@@ -31,3 +31,6 @@ Example Wednesday and Saturday at 8:00pm
 ``!lotto draw hour 8:00pm``
 
 Once the settings are complete you can open the lotto ``!lotto open true``
+
+### Change the name "Lotto" in chat
+In the ``LottoTranslates.xml`` file, find the ``<TranslateStruct id="lotto" value="lotto" />`` ligne and replace the value with your name, save file and reload in-game with the command ``!lotto reload``
