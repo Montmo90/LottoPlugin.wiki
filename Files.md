@@ -1,7 +1,7 @@
 ## FILES
 **Lotto/LottoConfig.cfg** - The config file *(all parameters can is change with a commands)*
 
-**Lotto/LottoPlayersPlay.xml** - The list of players who have played the Lotto *(is reset for each new Lotto)*
+**Lotto/LottoPlayersPlay.xml** - The list of players who have played the Lotto *(is reset for each new draw Lotto)*
 
 **Lotto/LottoPlayersWin.xml** - The list of players win who have winning the Lotto *(is never reset)*
 
